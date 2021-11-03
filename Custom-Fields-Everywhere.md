@@ -1,3 +1,5 @@
+![Main image of the extension](https://github.com/bubi-luka/mod_customfields/blob/master/wiki/00-logo.png)
+
 # Description
 Joomla! introduced a new, long awaited feature called "Custom Fields" into core in version 3.7, that was released in april 2017. The Custom Fields improved a lot since their introduction, but they still feel like they are an afterthought. Until version 4.0 they did not appear in search results and they can be still only part of the article.
 
