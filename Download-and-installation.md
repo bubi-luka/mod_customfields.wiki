@@ -1,6 +1,6 @@
 # Download
-1. You can download the module from JED (Joomla Extensions Directory) website either from inside your installation of Joomla or from the module website on JED.
-2. You can download the latest version of module from official webpage of Custom Fields Everywhere module.
+1. You can download the module from [JED (Joomla Extensions Directory) Custom Fields Everywhere website](https://extensions.joomla.org/extension/news-display/articles-display/custom-fields-everywhere/) either from inside your installation of Joomla or from the module website on JED.
+2. You can download the latest version of module from official webpage from [latest version of Custom Fields Everywhere](https://github.com/bubi-luka/mod_customfields/releases/latest).
 
 # Installation
 1. You can install the module from inside your Joomla installation: `System -> Install -> Extensions -> Install from Web`.
